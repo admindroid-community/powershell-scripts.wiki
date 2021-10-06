@@ -1,14 +1,8 @@
-Exchange Online provides many different reports to monitor email activities and audit emails to aid with compliance requirements. As an Exchange admin, you need to monitor  
-
-* Employee’s emails,  
-* Inbound/outbound mail traffic 
-* Number of spams and malwares detected,  
-* Number of emails sent and received by a specific user, 
-* Emails that matched with rules, policies, etc. 
+Exchange Online provides many different reports to monitor email activities and audit emails to aid with compliance requirements. As an Exchange admin, you need to monitor Employee’s emails, Inbound/outbound mail traffic, Number of spams and malwares detected, Number of emails sent and received by a specific user, Emails that matched with rules, policies, etc. 
 
 If you use Microsoft 365 Admin portal to view the above information, you might suffer in searching the right portal. Also, you need to navigate to multiple admin portals like Microsoft 365 admin center, Exchange admin center, Security and Compliance center, etc. So, most admins prefer PowerShell or Microsoft 365 monitoring tool to track email activities. 
 
-This blog lists the top 10 Exchange Online PowerShell cmdlets that help in monitoring and reporting employees’ email activity. With these cmdlets, you can generate the following Office 365 email reports. 
+This blog lists the **top 10** Exchange Online PowerShell cmdlets to monitor email activities. With these cmdlets, we have given **25+ PowerShell code samples** to generate detailed email activity reports. We have given a few reports below.
 
 * Email traffic report 
 * Inbound and Outbound email traffic report 
